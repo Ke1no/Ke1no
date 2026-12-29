@@ -1,26 +1,24 @@
 # Chenyu Zhong
 
-**UC Berkeley Statistics · Backend & full-stack development**
+I study statistics at **UC Berkeley** and build backend services and full-stack applications. I’m especially interested in search relevance and data consistency.
 
-I build web and Android applications, with an interest in API design, document retrieval, and turning data into useful product experiences.
-
-**Seeking Summer 2027 Software Engineering internships.**  
-[LinkedIn](https://www.linkedin.com/in/chenyu-zhong/) · [Explore my projects](https://github.com/Ke1no?tab=repositories)
+**Seeking a Summer 2027 software engineering internship.**  
+[LinkedIn](https://www.linkedin.com/in/chenyu-zhong/) · [All repositories](https://github.com/Ke1no?tab=repositories)
 
 ## Selected projects
 
-| Project | What you can explore | Core stack |
-| :--- | :--- | :--- |
-| **[MealRoute](https://github.com/Ke1no/MealRoute)** | Search 108 dishes across 12 restaurants, save favorites and try checkout. [Live demo](https://ke1no.github.io/MealRoute/) · [Mobile views](https://github.com/Ke1no/MealRoute/blob/main/docs/SHOWCASE.md) | Java · Spring Boot · PostgreSQL · React |
-| **[EchoSocial](https://github.com/Ke1no/EchoSocial)** | Share photos and videos, edit images in AI Studio and find collaborators through post search. [Gallery](https://github.com/Ke1no/EchoSocial/blob/main/docs/assets/echosocial-preview.jpg) | Go · Next.js · TypeScript |
-| **[DocAI](https://github.com/Ke1no/DocAI)** | Compare keyword, semantic and hybrid PDF search. Follow citations from an answer to the original page. [Search results](https://github.com/Ke1no/DocAI/blob/main/docs/assets/docai-evidence.jpg) | Python · FastAPI · Next.js · SQLite |
-| **[MelodyNest](https://github.com/Ke1no/MelodyNest)** | Browse albums, save tracks on Android and control playback from a shared mini-player. [Emulator view](https://github.com/Ke1no/MelodyNest/blob/main/docs/assets/melodynest-feed.png) | Kotlin · Jetpack Compose · Room · Media3 |
+**[MealRoute](https://github.com/Ke1no/MealRoute)** · Food ordering · Java, Spring Boot, PostgreSQL, React  
+I used **PostgreSQL row locks** to serialize cart updates. If another tab changes the cart, the API returns `409 Conflict` and the checkout page shows the revised order.  
+[Live browser demo](https://ke1no.github.io/MealRoute/) · [Architecture](https://github.com/Ke1no/MealRoute/blob/main/docs/ARCHITECTURE.md) · [Two-tab checkout test](https://github.com/Ke1no/MealRoute/blob/1417baec0b691aa9832eaa5851deee5094b8c7c3/scripts/browser_test.py#L278-L310)
 
-## Technical focus
+**[DocAI](https://github.com/Ke1no/DocAI)** · PDF research · Python, FastAPI, SQLite, Next.js  
+I combined BM25 and vector search using **reciprocal rank fusion**. Readers can compare the rankings for the same query and follow each citation to the original PDF page.  
+[Search example](https://github.com/Ke1no/DocAI/blob/main/docs/assets/docai-evidence.jpg) · [Architecture](https://github.com/Ke1no/DocAI/blob/main/docs/ARCHITECTURE.md) · [Ranking code](https://github.com/Ke1no/DocAI/blob/2c9d3d4b83a60daa1cbba39517f0335632b28e1f/api/hybrid.py#L55-L96)
 
-- **Backend:** Java, Spring Boot, Go, Python, FastAPI, REST APIs
-- **Web:** TypeScript, React, Next.js, TanStack Query, Tailwind CSS
-- **Android:** Kotlin, Jetpack Compose, MVVM, Hilt, Room, Retrofit
-- **Engineering:** API contracts, automated tests, GitHub Actions, reproducible local demos
+**[EchoSocial](https://github.com/Ke1no/EchoSocial)** · Photo and video sharing · Go, TypeScript, Next.js  
+The Go API checks file signatures against extensions on upload. **HTTP range requests** let viewers skip ahead in a video without downloading the entire file.  
+[Gallery](https://github.com/Ke1no/EchoSocial/blob/main/docs/assets/echosocial-preview.jpg) · [Architecture](https://github.com/Ke1no/EchoSocial/blob/main/docs/ARCHITECTURE.md) · [Media handler](https://github.com/Ke1no/EchoSocial/blob/3fe7359d1ef0dcfc2092a495d6273204b14815bd/backend/handler/media.go#L173-L187)
 
-I'm interested in backend, full-stack, and AI application engineering roles where I can combine software development with a statistical approach to problem-solving.
+**[MelodyNest](https://github.com/Ke1no/MelodyNest)** · Android music player · Kotlin, Jetpack Compose, Room, Media3  
+A **shared ViewModel** keeps one Media3 player running as listeners switch screens. Room stores favorites, and Kotlin Flow keeps the library in sync.  
+[Android preview](https://github.com/Ke1no/MelodyNest/blob/main/docs/assets/melodynest-feed.png) · [Architecture](https://github.com/Ke1no/MelodyNest/blob/main/docs/ARCHITECTURE.md) · [Emulator checks](https://github.com/Ke1no/MelodyNest/blob/main/docs/VALIDATION.md)
